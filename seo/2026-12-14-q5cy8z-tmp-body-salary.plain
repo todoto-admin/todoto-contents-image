@@ -1,0 +1,208 @@
+<div style="max-width:720px;margin:0 auto;padding:60px 20px 100px;">
+
+<img src="https://raw.githubusercontent.com/todoto-admin/todoto-contents-image/main/seo/2026-12-14-gu309x-salary-management-excel-cover.png" style="display:block;width:100%;max-width:100%;height:auto;border-radius:8px;" class="fr-fic fr-dii" alt="월급 관리 엑셀 비율 정하고 표 만드는 4단계 표지">
+
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:20px 0 28px;">월급 관리 엑셀은 실수령액을 필수 지출 · 자유 지출 · 저축 비율로 나누고 계획과 실제 금액을 한 표에서 비교하는 시트예요. 흔히 쓰는 50·30·20 기준으로 비율을 정하는 법과 엑셀 · 구글 시트에서 똑같이 쓰는 수식으로 표를 만드는 4단계를 정리했어요.</p>
+
+<div style="font-size:12px;font-weight:700;color:#3B7FC4;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">CHAPTER 01</div>
+<h2 style="font-size:22px;font-weight:700;line-height:1.4;color:#1A1814;margin:0 0 20px;"><span style="display:inline-block;">월급 관리 엑셀이</span> <span style="display:inline-block;">한 달 만에 멈추는 이유</span></h2>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">월급 관리 엑셀을 찾고 계신다면 월급날 들어온 돈이 2주 만에 어디로 갔는지 몰라 답답하셨을 텐데요. 지출 내역은 열심히 적었는데 이번 달이 잘 쓴 달인지 못 쓴 달인지는 여전히 감이 안 오는 경우가 많더라구요.</p>
+<div style="background:#F1F3F5;border-radius:10px;padding:20px 24px;margin:20px 0;">
+  <p style="font-size:14px;color:#3D3A34;line-height:1.75;margin:0 0 10px;">💬 "엑셀에 지출은 다 적는데 얼마를 써야 적당한지 모르겠어요."</p>
+  <p style="font-size:14px;color:#3D3A34;line-height:1.75;margin:0 0 10px;">💬 "저축은 늘 남으면 하는 돈이라 월말엔 0원이에요."</p>
+  <p style="font-size:14px;color:#3D3A34;line-height:1.75;margin:0;">💬 "양식을 받아도 다음 달엔 또 새 파일을 만들고 있어요."</p>
+</div>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">문제는 기록을 게을리해서가 아니라 기준 비율이 없어서입니다. 얼마까지 써도 되는지 정해 두지 않으면 적어 놓은 숫자를 비교할 대상이 없거든요. 그래서 월급 관리는 표를 꾸미기 전에 비율부터 정하는 게 순서예요.</p>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">통장을 용도별로 나누는 구조는 <a href="https://www.todoto.co.kr/gallary-executionlab-action-money/?bmode=view&amp;idx=170708882" style="color:#3B7FC4;text-decoration:underline;">통장 쪼개기</a> 글에 정리해 두었습니다. 이 글은 그 통장마다 얼마씩 넣을지 비율을 정하고 엑셀로 계획과 실제를 맞춰 보는 방법을 다룹니다.</p>
+
+<hr style="border:none;border-top:1px solid #E8E3DA;margin:48px 0 0;">
+<div style="margin-top:56px;">
+<div style="font-size:12px;font-weight:700;color:#3B7FC4;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">CHAPTER 02</div>
+<h2 style="font-size:22px;font-weight:700;line-height:1.4;color:#1A1814;margin:0 0 20px;"><span style="display:inline-block;">월급 관리 비율</span> <span style="display:inline-block;">정하는 기준</span></h2>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">월급 관리 비율은 실수령액을 필수 지출 · 자유 지출 · 저축으로 나누는 기준이에요. 가장 흔히 쓰는 출발점은 미국에서 시작돼 널리 알려진 50·30·20 기준입니다.</p>
+<div style="background:#F7F9FC;border:1px solid #D8E3EE;border-radius:12px;overflow:hidden;margin:20px 0;">
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">🏠 필수 지출 50%</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">월세 · 관리비 · 통신비 · 보험료 · 교통비 · 기본 식비처럼 안 쓰면 생활이 안 되는 돈</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">☕ 자유 지출 30%</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">외식 · 카페 · 쇼핑 · 취미 · 여행처럼 줄이거나 미룰 수 있는 돈</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">🏦 저축 20%</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">적금 · 비상금 · 대출 원금 상환처럼 미래의 나에게 보내는 돈</div>
+  </div>
+</div>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">이 숫자는 정답이 아니라 출발선입니다. 월세가 없거나 고정비가 적다면 저축 칸을 더 크게 잡기도 하고 대출 상환이 큰 시기라면 저축 칸에 상환을 함께 넣어 계산하기도 해요.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">50·30·20을 꼭 지켜야 하나요?</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">아니요. 내 지출이 지금 어떤 비율인지 먼저 확인하고 거기서 조금씩 기준 쪽으로 옮기는 게 오래 갑니다. 최근 두세 달 카드 명세서로 필수 지출 · 자유 지출 · 저축을 나눠 더해 보면 지금 내 월급 관리 비율이 나와요. 처음부터 기준에 맞추려고 하면 첫 달에 지쳐서 표를 닫게 되더라구요.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">저축 칸을 먼저 채우는 월급 관리 방법</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">저축 비율은 월급날 가장 먼저 떼어 둘 때 지켜집니다. 남은 돈을 저축하는 순서로는 월말에 저축 칸이 비기 쉬워요. 월급 관리 방법의 핵심은 비율을 정한 다음 저축 금액을 월급날 바로 옮기고 나머지 안에서 쓰는 것입니다.</p>
+</div>
+
+<hr style="border:none;border-top:1px solid #E8E3DA;margin:48px 0 0;">
+<div style="margin-top:56px;">
+<div style="font-size:12px;font-weight:700;color:#3B7FC4;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">CHAPTER 03</div>
+<h2 style="font-size:22px;font-weight:700;line-height:1.4;color:#1A1814;margin:0 0 20px;"><span style="display:inline-block;">월급 관리 엑셀</span> <span style="display:inline-block;">만드는 4단계</span></h2>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">월급 관리 엑셀은 항목 · 비율 · 목표 금액 · 실제 금액 · 차이 다섯 칸이면 충분합니다. 아래 수식은 엑셀과 구글 시트에서 똑같이 작동해요.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">① 실수령액과 항목 세 줄 적기</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">첫 단계는 B1 칸에 이번 달 실수령액을 적는 것입니다. 연봉이 아니라 통장에 실제로 들어온 금액을 넣어야 계산이 맞아요. 3행에 제목 줄을 만들고 4행부터 6행까지 필수 지출 · 자유 지출 · 저축을 한 줄씩 적습니다.</p>
+<div style="background:#F7F9FC;border:1px solid #D8E3EE;border-radius:12px;overflow:hidden;margin:20px 0;">
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">📝 A열 항목</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">필수 지출 · 자유 지출 · 저축</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">📊 B열 비율</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">50% · 30% · 20%처럼 내가 정한 월급 관리 비율</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">🎯 C열 목표 금액</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">실수령액 × 비율로 자동 계산</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">🧾 D열 실제 금액</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">지출 내역 시트에서 항목별로 자동 합계</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">✅ E열 차이</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">목표 금액에서 실제 금액을 뺀 값 · 남은 돈이 바로 보임</div>
+  </div>
+</div>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">② 비율로 목표 금액 계산하기</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">목표 금액은 실수령액에 비율을 곱하면 나옵니다. C4 칸에 아래 수식을 넣고 C6까지 끌어 내리세요. 실수령액 칸을 <span style="font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F0EFED;border-radius:4px;padding:1px 6px;color:#1A1814;">$B$1</span>로 고정해 두어서 끌어 내려도 기준이 움직이지 않아요.</p>
+<div style="background:#F6F5F3;border-radius:6px;padding:14px 18px;margin:16px 0;font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;color:#1A1814;line-height:1.7;white-space:pre-wrap;word-break:break-word;">=$B$1*B4</div>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">월급이 달마다 조금씩 다르다면 B1 한 칸만 고치면 됩니다. 세 줄의 목표 금액이 새 실수령액에 맞춰 다시 계산돼요.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">③ 지출 내역을 항목별로 모으기</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">실제 금액은 지출 내역 시트에 적은 돈을 SUMIF 함수로 항목별로 더해 채웁니다. 새 시트 이름을 「내역」으로 바꾸고 A열 날짜 · B열 내용 · C열 항목 · D열 금액 순서로 적어 주세요. C열 항목에는 필수 지출 · 자유 지출 · 저축 셋 중 하나만 적어야 합계가 맞습니다.</p>
+<div style="background:#F7F9FC;border:1px solid #D8E3EE;border-radius:12px;overflow:hidden;margin:20px 0;">
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">📝 기본 형태</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;"><span style="font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F0EFED;border-radius:4px;padding:1px 6px;color:#1A1814;">=SUMIF(조건 범위,조건,합계 범위)</span></div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">✅ 예시 수식</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">D4 칸에 <span style="font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F0EFED;border-radius:4px;padding:1px 6px;color:#1A1814;">=SUMIF(내역!C:C,A4,내역!D:D)</span> 를 넣고 D6까지 끌어 내리기</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">💡 결과</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">내역 시트에서 항목이 「필수 지출」인 줄의 금액만 더해져 D4에 들어감</div>
+  </div>
+</div>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">④ 차이와 실제 비율 확인하기</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">마지막 단계는 목표와 실제의 차이 · 실제 비율 두 가지를 계산하는 것입니다. E4 칸에는 남은 금액을 F4 칸에는 실제로 쓴 비율을 넣고 F열 서식을 백분율로 바꿔 주세요.</p>
+<div style="background:#F6F5F3;border-radius:6px;padding:14px 18px;margin:16px 0;font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;color:#1A1814;line-height:1.7;white-space:pre-wrap;word-break:break-word;">E4: =C4-D4
+F4: =D4/$B$1</div>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">E열이 마이너스가 되면 그 항목은 이번 달 비율을 넘은 거예요. 조건부 서식으로 0보다 작은 칸을 빨간색으로 칠해 두면 표를 열자마자 눈에 들어옵니다. 저축 줄은 반대로 실제 금액이 목표보다 커야 좋은 달이에요.</p>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">4단계를 마치면 표는 아래처럼 채워집니다. 실수령액 250만 원을 넣은 예시 숫자예요.</p>
+<div style="background:#F7F9FC;border:1px solid #D8E3EE;border-radius:12px;overflow:hidden;margin:20px 0;">
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">🏠 필수 지출</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">비율 50% · 목표 125만 원 · 실제 131만 원 · 차이 -6만 원 · 실제 비율 52%</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">☕ 자유 지출</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">비율 30% · 목표 75만 원 · 실제 69만 원 · 차이 6만 원 · 실제 비율 28%</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">🏦 저축</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">비율 20% · 목표 50만 원 · 실제 50만 원 · 차이 0원 · 실제 비율 20%</div>
+  </div>
+</div>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">이 예시라면 필수 지출이 6만 원 넘쳤고 자유 지출에서 그만큼 아껴 저축은 지킨 달이에요. 다음 달에는 필수 지출 안에서 줄일 수 있는 고정비가 있는지부터 보면 됩니다.</p>
+
+<div style="background:#F8FAFD;border:1px solid #EAF0F6;border-radius:10px;padding:16px 20px;margin:20px 0;">
+  <p style="font-size:12px;font-weight:700;color:#000CFE;margin:0 0 7px;">💡 Tips</p>
+  <p style="font-size:14px;color:#3D3A34;line-height:1.75;margin:0;"><strong>폰에서도 적고 싶다면 엑셀 파일을 구글 드라이브에 올려 구글 시트로 열어 보세요.</strong> 이 글의 수식은 구글 시트에서도 그대로 계산됩니다.</p>
+</div>
+</div>
+
+<hr style="border:none;border-top:1px solid #E8E3DA;margin:48px 0 0;">
+<div style="margin-top:56px;">
+<div style="font-size:12px;font-weight:700;color:#3B7FC4;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">CHAPTER 04</div>
+<h2 style="font-size:22px;font-weight:700;line-height:1.4;color:#1A1814;margin:0 0 20px;"><span style="display:inline-block;">월급 관리 엑셀</span> <span style="display:inline-block;">1년 이어 쓰는 법</span></h2>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">월급 관리 엑셀을 1년 동안 이어 쓰려면 매달 기록이 월간 · 연간 표로 자동으로 모이는 구조가 필요해요. 직접 만든 표는 한 달짜리라서 다음 달마다 시트를 복사하고 수식 범위를 다시 고쳐야 합니다. 이 과정이 귀찮아서 석 달째쯤 표가 멈추는 경우가 많아요.</p>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">엑셀로 비율 표를 만들어 보셨다면 다음은 기록이 알아서 모이는 구조입니다. 자동 집계와 AI 분석까지 원한다면 구글 시트 템플릿 <a href="https://www.todoto.co.kr/shop_view/?idx=106" style="color:#3B7FC4;text-decoration:underline;">원클릭 가계부</a>를 활용해 보세요. 투두투 원클릭 가계부는 AI 지출 분석과 저축 · 부채 · 보험 관리를 위한 구글 시트 가계부 템플릿이에요. 엑셀 파일로 계속 쓰고 싶다면 투두투의 엑셀 가계부 <a href="https://www.todoto.co.kr/shop_view/?idx=4" style="color:#3B7FC4;text-decoration:underline;">갓생 가계부</a>도 있습니다.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">한 줄 적으면 월간 · 연간 보고서까지</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">매달 표를 새로 만들지 않으려면 기록하는 곳을 한 곳으로 두고 보고서가 따라오게 하면 됩니다. 원클릭 가계부는 기록 시트에 한 줄을 적으면 연간 · 월간 상세 보고서와 캘린더형 보기에 자동으로 모여요. 지출을 입력하면 카테고리도 자동으로 분류돼서 손으로 항목을 고르는 일이 줄어듭니다.</p>
+<img src="https://raw.githubusercontent.com/todoto-admin/todoto-contents-image/main/seo/2026-10-26-rpnkf9-oneclick-budget-record.gif" style="display:block;width:100%;max-width:100%;height:auto;border-radius:8px;margin:16px 0;" class="fr-fic fr-dii" alt="월급 관리 엑셀 대신 구글 시트 원클릭 가계부 기록 시트에 지출 한 줄을 입력하는 화면">
+
+<div style="margin:48px 0;padding:32px 24px;border-radius:8px;background:#F3F6F9;">
+  <p style="text-align:center;font-size:15px;font-weight:700;color:#1A1814;line-height:1.7;margin:0 0 6px 0;">월급 관리 표를 매달 새로 만들기 지쳤다면</p>
+  <p style="text-align:center;font-size:14px;color:#3D3A34;line-height:1.8;margin:0 0 20px 0;">한 줄 기록으로 보고서와 AI 분석까지<br>구글 시트로 이어 쓰는 가계부</p>
+  <p style="text-align:center;margin:0;">
+    <a href="https://www.todoto.co.kr/shop_view/?idx=106">
+      <span style="display:inline-block;padding:10px 24px;border-radius:5px;background:#000cfe;color:#ffffff;font-weight:bold;">원클릭 가계부 보러가기</span>
+    </a>
+  </p>
+</div>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">비율이 넘친 달은 AI 분석으로</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">비율을 넘긴 원인은 표를 오래 들여다보기보다 지출 패턴을 분석해 보는 게 빠릅니다. 원클릭 가계부는 AI가 쌓인 기록으로 지출 패턴을 분석하고 절약할 곳을 짚어 줘요. 자유 지출이 비율을 넘은 달에 어느 항목에서 늘었는지 확인할 때 쓰기 좋습니다.</p>
+<img src="https://raw.githubusercontent.com/todoto-admin/todoto-contents-image/main/seo/2026-10-26-pj55cj-oneclick-budget-ai-ask.gif" style="display:block;width:100%;max-width:100%;height:auto;border-radius:8px;margin:16px 0;" class="fr-fic fr-dii" alt="월급 관리 엑셀 대신 구글 시트 원클릭 가계부에서 AI가 지출을 분석하는 화면">
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">저축 · 부채 · 보험도 한 파일에서</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">저축 비율을 지키려면 쌓인 저축과 남은 대출이 지출 옆에 같이 보여야 합니다. 원클릭 가계부는 저축 · 부채 · 보험을 같은 파일 안에서 함께 관리해요. 대출 상환을 저축 칸에 넣어 계산하는 분이라면 상환이 얼마나 진행됐는지도 한 파일에서 확인할 수 있습니다.</p>
+
+<div style="position:relative;background:#EAEFFF;border:1px solid #D6DEFF;border-radius:10px;overflow:hidden;margin:24px 0;">
+  <div style="position:relative;padding:20px 24px;">
+    <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.02em;color:#ffffff;background:#000CFE;padding:5px 11px;">✍️ todoto Editor's Note</span>
+    <p style="font-size:14px;color:#3D3A34;line-height:1.85;margin:12px 0 0;">원클릭 가계부 고객 후기에서 반복되는 칭찬은 보험 · 저축 · 부채를 한 번에 관리할 수 있어서 편하다는 점이에요. 처음 세팅이 조금 어렵다는 반응도 있어서 영상 가이드를 함께 드리고 있습니다. 카테고리를 우리 집에 맞게 한 번만 잡아 두면 그다음부터는 한 줄씩 적기만 하면 돼요.</p>
+    <p style="font-size:10px;color:#9AA6C2;margin:12px 0 0;text-align:right;">투두투 운영 기록</p>
+  </div>
+</div>
+
+<div style="margin:40px 0;">
+  <p style="font-size:13px;font-weight:700;color:#3B7FC4;letter-spacing:0.06em;margin:0 0 14px;">❓ 자주 묻는 질문</p>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0 0 10px;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 월급의 몇 %를 저축해야 하나요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">정해진 답은 없고 흔히 쓰는 50·30·20 기준에서는 20%를 출발점으로 둡니다. 지금 저축 비율이 그보다 낮다면 한 번에 맞추기보다 달마다 조금씩 올려 가는 편이 오래 가요.</p>
+  </div>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0 0 10px;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 직장인 월급 관리 엑셀은 구글 시트에서도 쓸 수 있나요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">네 이 글에서 만든 표와 수식은 구글 시트에서도 그대로 작동합니다. 엑셀 파일을 구글 드라이브에 올린 뒤 구글 시트로 열면 됩니다.</p>
+  </div>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0 0 10px;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 월급이 매달 다르면 비율은 어떻게 하나요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">비율은 그대로 두고 실수령액 칸만 바꾸면 됩니다. 목표 금액이 비율로 계산되기 때문에 월급이 줄어든 달은 쓸 수 있는 금액도 함께 줄어 보여요.</p>
+  </div>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 갓생 가계부와 원클릭 가계부는 뭐가 다른가요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">갓생 가계부는 MS 엑셀 · 원클릭 가계부는 구글 시트 기반입니다. 쓰시는 프로그램에 맞춰 고르시면 되고 원클릭 가계부는 부채 · 저축 · 보험 관리와 AI 분석까지 더 다양한 기능을 담고 있어요.</p>
+  </div>
+</div>
+
+<div style="background:#F4F8FC;border:1px solid #D8E3EE;border-radius:12px;padding:24px 28px;margin:48px 0 0;">
+  <p style="font-size:13px;font-weight:700;color:#3B7FC4;letter-spacing:0.06em;margin:0 0 14px;">👉 월급 · 돈 관리를 더 배우고 싶다면?</p>
+  <ul style="margin:0;padding:0 0 0 4px;list-style:none;">
+    <li style="padding:8px 0;border-bottom:1px solid #E8EFF7;"><a href="https://www.todoto.co.kr/gallary-executionlab-action-money/?bmode=view&amp;idx=170708882" style="font-size:14px;color:#3B7FC4;text-decoration:underline;line-height:1.6;">통장 쪼개기 방법 저축 · 생활비 · 고정비 분리하는 기본 원칙 →</a></li>
+    <li style="padding:8px 0;border-bottom:1px solid #E8EFF7;"><a href="https://www.todoto.co.kr/gallary-executionlab-action-money/?bmode=view&amp;idx=170822301" style="font-size:14px;color:#3B7FC4;text-decoration:underline;line-height:1.6;">엑셀 가계부 양식 고정지출 점검 시트 무료 다운로드 →</a></li>
+    <li style="padding:8px 0;"><a href="https://www.todoto.co.kr/gallary-executionlab-action-money/?bmode=view&amp;idx=171240418" style="font-size:14px;color:#3B7FC4;text-decoration:underline;line-height:1.6;">가계부 쓰는법 왜 매번 작심삼일로 끝날까요? →</a></li>
+  </ul>
+</div>
+</div>
+
+<div style="text-align:center;margin-top:60px;padding-top:48px;border-top:2px solid #1A1814;">
+  <h2 style="font-size:20px;font-weight:700;color:#1A1814;margin:0 0 16px;">월급 관리는<br>비율 한 줄에서 시작돼요</h2>
+  <p style="font-size:15px;color:#3D3A34;line-height:1.85;max-width:500px;margin:0 auto 12px;">실수령액을 세 칸으로 나누고<br>월급날 저축부터 옮기고<br>월말에 계획과 실제를 비교하기.<br>표는 그다음이에요.</p>
+  <p style="font-size:15px;font-weight:700;color:#3B7FC4;margin:20px 0 28px;">이번 달 월급 관리 비율부터 적어 보세요.</p>
+  <div style="margin:48px 0;padding:32px 24px;border-radius:8px;background:#F3F6F9;">
+    <p style="text-align:center;font-size:14px;color:#3D3A34;line-height:1.85;margin:0 0 20px 0;">자동 집계와 AI 분석으로<br>월급 관리를 1년 이어 가고 싶다면</p>
+    <p style="text-align:center;margin:0;"><a href="https://www.todoto.co.kr/shop_view/?idx=106"><span style="display:inline-block;padding:10px 24px;border-radius:5px;background:#000cfe;color:#ffffff;font-weight:bold;">원클릭 가계부 보러가기</span></a></p>
+  </div>
+</div>
+
+<div style="text-align:center;margin-top:44px;padding-top:38px;border-top:1px solid #E8E3DA;">
+  <p style="font-size:14px;font-weight:600;color:#000000;margin:0;">오늘의 실천이 내일을 만든다</p>
+  <img src="https://cdn.imweb.me/upload/S202312213f075e1a6dec0/833be6e4f727b.png" alt="todoto" style="height:24px;width:auto;margin-top:14px;display:inline-block;">
+</div>
+
+</div>
