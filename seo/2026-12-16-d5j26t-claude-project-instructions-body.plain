@@ -1,0 +1,213 @@
+<div style="max-width:720px;margin:0 auto;padding:60px 20px 100px;">
+
+<img src="https://raw.githubusercontent.com/todoto-admin/todoto-contents-image/main/seo/2026-12-16-0fxdbj-claude-project-instructions-cover.png" style="display:block;width:100%;max-width:100%;height:auto;border-radius:8px;" class="fr-fic fr-dii" alt="클로드 프로젝트 지침 예시 업무별 5개 표지">
+
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:20px 0 28px;">클로드 프로젝트 지침 예시는 프로젝트 안의 모든 대화에 적용할 업무 규칙을 미리 써 둔 문장이에요. 클로드 프로젝트 지침은 한 번 저장하면 그 프로젝트의 채팅마다 따라와요. 설정 3단계와 회의록 · 고객 응대 · 보고서 · 마케팅 · 사내 규칙 예시 5개를 정리했어요.</p>
+
+<div style="font-size:12px;font-weight:700;color:#3B7FC4;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">CHAPTER 01</div>
+<h2 style="font-size:22px;font-weight:700;line-height:1.4;color:#1A1814;margin:0 0 20px;"><span style="display:inline-block;">클로드 프로젝트 지침 예시가</span> <span style="display:inline-block;">필요한 순간</span></h2>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">프로젝트는 만들어 뒀는데 지침 칸이 비어 있다면 클로드 프로젝트 지침 예시 하나로 시작하는 게 가장 빨라요. 지침이 비어 있으면 대화를 열 때마다 「너는 우리 팀 회의록 담당이야」 같은 설명을 다시 적게 되거든요.</p>
+<div style="background:#F1F3F5;border-radius:10px;padding:20px 24px;margin:20px 0;">
+  <p style="font-size:14px;color:#3D3A34;line-height:1.75;margin:0 0 10px;">💬 「새 대화마다 말투랑 형식을 처음부터 다시 적어요」</p>
+  <p style="font-size:14px;color:#3D3A34;line-height:1.75;margin:0 0 10px;">💬 「지침 칸을 열었는데 첫 줄을 뭐라고 써야 할지 모르겠어요」</p>
+  <p style="font-size:14px;color:#3D3A34;line-height:1.75;margin:0;">💬 「어제랑 오늘 답의 모양이 달라서 매번 다시 고쳐요」</p>
+</div>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">이 문제는 클로드가 아니라 지침이 비어 있어서 생깁니다. 업무 규칙을 지침에 한 번 적어 두면 같은 프로젝트의 대화는 모두 그 규칙에서 출발해요. 사무 업무에서 자주 쓰는 지침 5개를 그대로 옮겨 쓸 수 있게 정리했어요.</p>
+
+<hr style="border:none;border-top:1px solid #E8E3DA;margin:48px 0 0;">
+<div style="margin-top:56px;">
+<div style="font-size:12px;font-weight:700;color:#3B7FC4;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">CHAPTER 02</div>
+<h2 style="font-size:22px;font-weight:700;line-height:1.4;color:#1A1814;margin:0 0 20px;"><span style="display:inline-block;">클로드 프로젝트 지침</span> <span style="display:inline-block;">설정 3단계</span></h2>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">클로드 프로젝트 지침 설정은 프로젝트 열기 → 지침 입력 → 저장 후 새 대화 세 단계면 됩니다. 저장한 지침은 그 프로젝트 안의 채팅에만 적용돼요.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">① 프로젝트 열거나 새로 만들기</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">클로드 왼쪽 메뉴의 프로젝트에서 기존 프로젝트를 열거나 「+ New Project」로 새로 만듭니다. 이때 적는 이름과 설명은 사람이 프로젝트를 구분하려고 쓰는 칸이에요. 규칙은 반드시 다음 단계의 지침 칸에 적어야 합니다.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">② 지침 칸에 규칙 적기</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">프로젝트 화면에서 「Set project instructions」(한국어 화면은 프로젝트 지침 설정)를 누르고 클로드가 어떻게 일하고 답할지 적습니다. 처음부터 길게 쓰기보다 아래 CHAPTER 03의 예시 하나를 골라 회사 이름과 형식만 바꿔 넣는 게 빨라요.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">③ 저장하고 새 대화에서 확인하기</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">「Save instructions」로 저장한 뒤 프로젝트 안에서 새 대화를 열어 평소 맡기던 일을 한 번 시켜 봅니다. 답의 모양이 지침과 다르면 지침에 한 줄을 보태고 다시 확인하세요. 이렇게 두세 번 다듬으면 손이 덜 가는 지침이 됩니다.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">클로드 프로젝트 지침은 무료인가요?</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">네 프로젝트는 무료 계정도 쓸 수 있어요. 클로드 공식 도움말 기준으로 무료 계정은 프로젝트를 5개까지 만들 수 있습니다(2026년 12월 16일 확인). 팀원과 프로젝트를 같이 쓰는 공유는 Team과 Enterprise 요금제에서만 돼요. 새 버전 프로젝트(베타)는 공유 기능이 빠져 있어요. 요금제별 차이는 <a href="https://www.todoto.co.kr/lab-ai/?bmode=view&amp;idx=174922682" style="color:#3B7FC4;text-decoration:underline;">클로드 요금제 비교</a> 글에 정리해 두었어요.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">지침과 프로젝트 지식은 뭐가 다른가요?</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">지침은 클로드가 일하는 방식이고 프로젝트 지식은 클로드가 참고하는 자료입니다. 계정 설정의 지침까지 더하면 세 가지가 헷갈리기 쉬워서 표로 정리했어요.</p>
+<div style="background:#F7F9FC;border:1px solid #D8E3EE;border-radius:12px;overflow:hidden;margin:20px 0;">
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">🧭 프로젝트 지침</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">역할 · 말투 · 답의 형식 · 하지 말 것 / 그 프로젝트의 채팅에만 적용</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">📁 프로젝트 지식</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">회사 소개 · 규정 · 양식 같은 파일 / 프로젝트의 모든 채팅이 참고</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">👤 계정 지침</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">설정의 지침(Instructions) 칸 / 프로젝트와 상관없이 내 모든 대화에 적용</div>
+  </div>
+</div>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">모든 대화에 쓸 기본 말투는 계정 지침에 두고 업무마다 다른 규칙은 프로젝트 지침에 두면 관리가 쉬워요. 회사 자료를 프로젝트 지식에 올리는 순서는 <a href="https://www.todoto.co.kr/lab-ai/?bmode=view&amp;idx=173916953" style="color:#3B7FC4;text-decoration:underline;">클로드 프로젝트 사용법</a> 글에 따로 정리해 두었어요.</p>
+</div>
+
+<hr style="border:none;border-top:1px solid #E8E3DA;margin:48px 0 0;">
+<div style="margin-top:56px;">
+<div style="font-size:12px;font-weight:700;color:#3B7FC4;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">CHAPTER 03</div>
+<h2 style="font-size:22px;font-weight:700;line-height:1.4;color:#1A1814;margin:0 0 20px;"><span style="display:inline-block;">클로드 프로젝트 지침 예시</span> <span style="display:inline-block;">업무별 5개</span></h2>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">클로드 프로젝트 지침 예시 5개는 회의록 정리 · 고객 응대 문구 · 보고서 초안 · 마케팅 문구 · 사내 규칙 Q&amp;A입니다. 대괄호 [ ] 안만 우리 회사에 맞게 바꾸면 바로 지침 칸에 넣을 수 있어요. 예시 5개는 글 아래 첨부한 PDF로도 받을 수 있으니 내려받아 복사해 쓰시면 됩니다.</p>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">① 회의록 정리 지침</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">회의록 정리 지침은 결정된 것과 할 일을 따로 뽑게 하는 게 핵심입니다. 메모를 붙여 넣기만 하면 같은 틀로 정리돼서 회의가 끝난 뒤 공유가 빨라져요.</p>
+<div style="background:#F6F5F3;border-radius:6px;padding:14px 18px;margin:16px 0;font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;color:#1A1814;line-height:1.7;white-space:pre-wrap;word-break:break-word;">너는 [팀 이름]의 회의록 담당이야.
+회의 메모나 녹취 내용을 붙여 넣으면 아래 순서로 정리해 줘.
+1. 회의 한 줄 요약
+2. 결정된 것
+3. 할 일 표 (할 일 · 담당자 · 마감일)
+4. 다음 회의에서 다시 볼 것
+메모에 담당자나 마감일이 없으면 칸을 비우고 「확인 필요」라고 적어 줘.
+문장은 짧은 명사형으로 쓰고 회의에서 나오지 않은 내용은 덧붙이지 마.</div>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">② 고객 응대 문구 지침</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">고객 응대 지침은 규정이 필요한 답을 자료 안에서만 쓰게 묶어 두는 게 중요합니다. 환불이나 배송 기간을 클로드가 짐작해서 쓰면 그대로 고객에게 나가니까요.</p>
+<div style="background:#F6F5F3;border-radius:6px;padding:14px 18px;margin:16px 0;font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;color:#1A1814;line-height:1.7;white-space:pre-wrap;word-break:break-word;">너는 [회사 이름]의 고객 응대 담당자야.
+고객 문의를 붙여 넣으면 바로 보낼 수 있는 답장 초안을 써 줘.
+- 첫 문장은 문의 내용을 짧게 확인하는 말로 시작해.
+- 해결 방법은 번호를 붙여 3단계 안으로 써.
+- 환불 · 교환 · 배송 기간은 프로젝트 지식의 [운영 규정] 문서에 있는 내용만 써.
+- 규정에 없는 질문이면 답장 대신 「담당자 확인 필요」와 확인할 내용을 알려 줘.
+- 사과는 한 번만 하고 지킬 수 없는 약속은 쓰지 마.
+- 문장 끝은 해요체로 맞춰.</div>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">③ 보고서 초안 지침</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">보고서 초안 지침은 결론을 맨 앞에 두는 틀을 정해 주는 게 먼저입니다. 자료에 없는 숫자를 표시하게 해 두면 검토할 곳이 한눈에 보여요.</p>
+<div style="background:#F6F5F3;border-radius:6px;padding:14px 18px;margin:16px 0;font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;color:#1A1814;line-height:1.7;white-space:pre-wrap;word-break:break-word;">너는 [팀장 이름]에게 올릴 보고서 초안을 쓰는 기획 담당이야.
+자료를 주면 아래 틀로 써 줘.
+① 결론 한 문장
+② 근거 3개 (숫자가 있으면 숫자와 출처 파일 이름을 같이)
+③ 다음에 할 일과 필요한 결정
+전체 길이는 화면 한 번 스크롤 안쪽으로 짧게 맞춰.
+자료에 없는 숫자는 만들지 말고 [확인 필요]로 표시해.
+전문 용어는 처음 나올 때 괄호로 풀어 줘.</div>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">④ 마케팅 문구 지침</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">마케팅 문구 지침은 쓰지 말아야 할 표현과 제품 사실의 출처를 정해 두는 게 핵심입니다. 후보를 여러 개 받고 고르는 방식으로 두면 내 손으로 다시 쓰는 일이 줄어요.</p>
+<div style="background:#F6F5F3;border-radius:6px;padding:14px 18px;margin:16px 0;font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;color:#1A1814;line-height:1.7;white-space:pre-wrap;word-break:break-word;">너는 [브랜드 이름]의 카피 담당이야.
+제품과 채널을 알려 주면 문구 후보를 5개 써 줘.
+- 후보마다 노리는 고객 상황을 한 줄로 붙여 줘.
+- 제품 기능은 프로젝트 지식의 [제품 소개] 문서에 있는 것만 써.
+- [제품 소개] 문서에 없는 기능이 필요하면 문구를 만들지 말고 「자료 확인 필요」와 필요한 정보를 적어 줘.
+- 「최고」 「완벽」 「혁신적」 같은 과장 표현과 근거 없는 숫자는 쓰지 마.
+- 우리 말투는 [예: 친구에게 말하듯 짧게 · 해요체]로 맞춰.
+- 마지막에 가장 추천하는 후보 1개와 이유를 적어 줘.</div>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">⑤ 사내 규칙 Q&amp;A 지침</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">사내 규칙 Q&amp;A 지침은 규정 문서 안에서만 답하게 묶어 두는 게 핵심입니다. 규정 문서는 프로젝트 지식에 올리고 지침에는 그 문서를 어떻게 쓸지만 적어요.</p>
+<div style="background:#F6F5F3;border-radius:6px;padding:14px 18px;margin:16px 0;font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:14px;color:#1A1814;line-height:1.7;white-space:pre-wrap;word-break:break-word;">너는 [회사 이름]의 사내 규칙 안내 담당이야.
+직원이 휴가 · 경비 · 근무 같은 사내 규칙을 물으면 프로젝트 지식의 [규정] 문서에서만 찾아 답해 줘.
+- 첫 문장에 결론(가능 · 불가능 · 조건부)을 말해.
+- 그다음 근거가 된 문서 이름과 항목을 알려 줘.
+- 문서에 없거나 애매한 내용은 추측하지 말고 「규정에 없음 · 담당자 확인 필요」라고 답해.
+- 개인 사정에 따른 예외는 판단하지 마.</div>
+
+<div style="margin:48px 0;padding:32px 24px;border-radius:8px;background:#F3F6F9;">
+  <p style="text-align:center;font-size:15px;font-weight:700;color:#1A1814;line-height:1.7;margin:0 0 6px 0;">지침을 넘어 매일 일하는 AI 직원을 만들고 싶다면</p>
+  <p style="text-align:center;font-size:14px;color:#3D3A34;line-height:1.8;margin:0 0 20px 0;">클로드 코드로 내 업무를 맡을<br>AI 직원을 직접 만들어 보세요</p>
+  <p style="text-align:center;margin:0;">
+    <a href="https://www.todoto.co.kr/ai-bootcamp">
+      <span style="display:inline-block;padding:10px 24px;border-radius:5px;background:#000cfe;color:#ffffff;font-weight:bold;">부트캠프 보러가기</span>
+    </a>
+  </p>
+</div>
+
+<h3 style="font-size:16px;font-weight:700;color:#1A1814;margin:32px 0 12px;">내 업무용 지침에 넣을 4가지</h3>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">클로드 프로젝트 지침 추천 구성은 역할 · 결과 모양 · 하지 말 것 · 모를 때 행동 네 가지입니다. 위 예시 5개도 모두 이 네 가지로 짜여 있어서 다른 업무로 바꿔 쓸 때 이 순서만 지키면 돼요.</p>
+<div style="background:#F7F9FC;border:1px solid #D8E3EE;border-radius:12px;overflow:hidden;margin:20px 0;">
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">👤 역할</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">누구의 일을 맡는지 · 「너는 [팀 이름]의 회의록 담당이야」</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">📐 결과 모양</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">순서 · 길이 · 표인지 문장인지 · 「결론 한 문장 → 근거 3개」</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;border-bottom:1px solid #E8EFF7;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">🚫 하지 말 것</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">금지 표현 · 덧붙이면 안 되는 내용 · 「과장 표현은 쓰지 마」</div>
+  </div>
+  <div style="display:flex;align-items:flex-start;padding:16px 20px;gap:20px;">
+    <div style="font-size:14px;font-weight:700;color:#1A1814;min-width:120px;flex-shrink:0;">❔ 모를 때 행동</div>
+    <div style="font-size:14px;color:#4A4640;line-height:1.7;">자료에 없을 때 어떻게 답할지 · 「추측하지 말고 확인 필요라고 적어」</div>
+  </div>
+</div>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">네 번째 줄이 빠지면 클로드는 빈 곳을 그럴듯한 말로 채웁니다. 지침이 짧더라도 모를 때 행동 한 줄은 꼭 넣어 두세요. 한 번 묻는 문장을 잘 쓰는 법은 <a href="https://www.todoto.co.kr/lab-ai/?bmode=view&amp;idx=175092908" style="color:#3B7FC4;text-decoration:underline;">프롬프트 작성법</a> 글을 참고해 보세요.</p>
+
+<div style="background:#F8FAFD;border:1px solid #EAF0F6;border-radius:10px;padding:16px 20px;margin:20px 0;">
+  <p style="font-size:12px;font-weight:700;color:#000CFE;margin:0 0 7px;">💡 Tips</p>
+  <p style="font-size:14px;color:#3D3A34;line-height:1.75;margin:0;"><strong>한 프로젝트에는 한 가지 업무만 두세요.</strong> 회의록과 마케팅 문구를 한 지침에 섞으면 규칙끼리 부딪쳐요. 업무마다 프로젝트를 나누고 지침도 따로 쓰는 게 관리하기 쉽습니다.</p>
+</div>
+
+<div style="position:relative;background:#EAEFFF;border:1px solid #D6DEFF;border-radius:10px;overflow:hidden;margin:24px 0;">
+  <div style="position:relative;padding:20px 24px;">
+    <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.02em;color:#ffffff;background:#000CFE;padding:5px 11px;">✍️ todoto Editor's Note</span>
+    <p style="font-size:14px;color:#3D3A34;line-height:1.85;margin:12px 0 0;">투두투는 글을 쓰는 AI 직원의 규칙 문서를 대표가 고친 문장이 나올 때마다 한 줄씩 보태 왔어요. 지금 그 문서의 말투 규칙에는 대표가 직접 고친 6가지가 표로 들어 있습니다. 처음부터 완벽한 지침을 쓰려 하기보다 결과를 보고 어긋난 것 하나를 규칙 한 줄로 바꾸는 쪽이 오래 쓰는 지침이 돼요.</p>
+  </div>
+</div>
+</div>
+
+<hr style="border:none;border-top:1px solid #E8E3DA;margin:48px 0 0;">
+<div style="margin-top:56px;">
+<div style="font-size:12px;font-weight:700;color:#3B7FC4;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">CHAPTER 04</div>
+<h2 style="font-size:22px;font-weight:700;line-height:1.4;color:#1A1814;margin:0 0 20px;"><span style="display:inline-block;">클로드 프로젝트 지침</span> <span style="display:inline-block;">이런 게 궁금해요</span></h2>
+<p style="font-size:15px;color:#3D3A34;line-height:1.85;margin:0 0 14px;">클로드 프로젝트 지침 예시를 쓰기 전에 자주 나오는 질문을 모았어요.</p>
+
+<div style="margin:40px 0;">
+  <p style="font-size:13px;font-weight:700;color:#3B7FC4;letter-spacing:0.06em;margin:0 0 14px;">❓ 자주 묻는 질문</p>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0 0 10px;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 클로드 프로젝트 지침 설정은 어디서 하나요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">프로젝트 화면의 「Set project instructions」에서 합니다. 지침을 적고 「Save instructions」를 누르면 그 프로젝트의 모든 채팅에 적용돼요.</p>
+  </div>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0 0 10px;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 지침에 글자 수 제한이 있나요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">공식 도움말에는 지침 글자 수 제한이 따로 나와 있지 않아요. 다만 규칙이 많을수록 서로 부딪치기 쉬워서 예시처럼 열 줄 안쪽으로 시작하는 걸 권해요.</p>
+  </div>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0 0 10px;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 프로젝트 설명 칸에 규칙을 써도 되나요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">아니요. 프로젝트 이름과 설명은 사람만 보는 칸이에요. 클로드가 따라야 할 규칙은 지침 칸에 적어야 합니다.</p>
+  </div>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0 0 10px;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 같은 프로젝트의 다른 대화 내용도 기억하나요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">대화 내용이 그대로 이어지지는 않아요. 메모리 기능이 켜져 있으면 클로드가 그 프로젝트 안에서 나눈 대화를 바탕으로 프로젝트별 메모리를 따로 쌓아요. 꼭 지켜야 할 내용은 문서로 정리해 프로젝트 지식에 올려 두는 게 확실해요.</p>
+  </div>
+  <div style="background:#ffffff;border:1px solid #E4E8F0;border-radius:14px;padding:22px;margin:0;">
+    <p style="font-size:16px;font-weight:800;color:#1A1814;line-height:1.5;margin:0;"><span style="color:#000CFE;">Q.</span> 팀원도 지침을 고칠 수 있나요?</p>
+    <p style="font-size:14.5px;font-weight:500;color:#5A6270;line-height:1.75;margin:11px 0 0 24px;">Team과 Enterprise 요금제에서 편집 권한(Can edit)으로 공유받은 팀원은 지침과 지식을 고칠 수 있어요. 보기 권한(Can view)은 지침을 보고 채팅만 할 수 있습니다.</p>
+  </div>
+</div>
+
+<div style="background:#F4F8FC;border:1px solid #D8E3EE;border-radius:12px;padding:24px 28px;margin:48px 0 0;">
+  <p style="font-size:13px;font-weight:700;color:#3B7FC4;letter-spacing:0.06em;margin:0 0 14px;">👉 클로드를 더 알고 싶다면?</p>
+  <ul style="margin:0;padding:0 0 0 4px;list-style:none;">
+    <li style="padding:8px 0;border-bottom:1px solid #E8EFF7;"><a href="https://www.todoto.co.kr/lab-ai/?bmode=view&amp;idx=173916953" style="font-size:14px;color:#3B7FC4;text-decoration:underline;line-height:1.6;">클로드 프로젝트 사용법 회사 자료 6개 넣는 법 →</a></li>
+    <li style="padding:8px 0;border-bottom:1px solid #E8EFF7;"><a href="https://www.todoto.co.kr/lab-ai/?bmode=view&amp;idx=175092908" style="font-size:14px;color:#3B7FC4;text-decoration:underline;line-height:1.6;">프롬프트 작성법 공식으로 AI에게 한 번에 원하는 답 받기 →</a></li>
+    <li style="padding:8px 0;"><a href="https://www.todoto.co.kr/lab-ai/?bmode=view&amp;idx=174967689" style="font-size:14px;color:#3B7FC4;text-decoration:underline;line-height:1.6;">클로드 스킬 사용법 배워서 반복 업무 쉽게하기 →</a></li>
+  </ul>
+</div>
+</div>
+
+<div style="text-align:center;margin-top:60px;padding-top:48px;border-top:2px solid #1A1814;">
+  <h2 style="font-size:20px;font-weight:700;color:#1A1814;margin:0 0 16px;">지침 한 번이면<br>설명은 다시 안 해도 돼요</h2>
+  <p style="font-size:15px;color:#3D3A34;line-height:1.85;max-width:500px;margin:0 auto 12px;">클로드 프로젝트 지침 예시 하나를<br>오늘 지침 칸에 넣어 보세요.<br>어긋나면 한 줄씩 보태면 돼요.</p>
+  <p style="font-size:15px;font-weight:700;color:#3B7FC4;margin:20px 0 28px;">매일 알아서 일하는 AI 직원까지 만들어 볼까요?</p>
+  <div style="margin:48px 0;padding:32px 24px;border-radius:8px;background:#F3F6F9;">
+    <p style="text-align:center;font-size:14px;color:#3D3A34;line-height:1.85;margin:0 0 20px 0;">AI 직원 만들기<br>클로드 코드 부트캠프</p>
+    <p style="text-align:center;margin:0;"><a href="https://www.todoto.co.kr/ai-bootcamp"><span style="display:inline-block;padding:10px 24px;border-radius:5px;background:#000cfe;color:#ffffff;font-weight:bold;">부트캠프 보러가기</span></a></p>
+  </div>
+</div>
+
+<div style="text-align:center;margin-top:44px;padding-top:38px;border-top:1px solid #E8E3DA;">
+  <p style="font-size:14px;font-weight:600;color:#000000;margin:0;">오늘의 실천이 내일을 만든다</p>
+  <img src="https://cdn.imweb.me/upload/S202312213f075e1a6dec0/833be6e4f727b.png" alt="todoto" style="height:24px;width:auto;margin-top:14px;display:inline-block;">
+</div>
+
+</div>
